@@ -684,3 +684,41 @@
 @media (max-width: 767px) {
   .t-menu-desktop-item { font-size: 44px; line-height: 46.2px; letter-spacing: -1.98px; }
 }
+
+/* ===== Home mobile (< 768px) — values from Figma Home / Mobile 393 ===== */
+.t-hm-wordmark { font-family: var(--font-inter), var(--font-pretendard), sans-serif; font-weight: 600; font-size: 22px; line-height: 28px; letter-spacing: -0.4px; }
+.t-hm-mono12 { font-family: var(--font-geist-mono), ui-monospace, monospace; font-weight: 400; font-size: 12px; line-height: 18px; letter-spacing: 0px; }
+.t-hm-mono15 { font-family: var(--font-geist-mono), ui-monospace, monospace; font-weight: 400; font-size: 15px; line-height: 22px; letter-spacing: 0px; }
+.t-hm-mono16 { font-family: var(--font-geist-mono), ui-monospace, monospace; font-weight: 400; font-size: 16px; line-height: 24px; letter-spacing: 0px; }
+.t-hm-hero { font-family: var(--font-garamond), 'EB Garamond', serif; font-weight: 500; font-size: 44.8px; line-height: 43.9px; letter-spacing: -0.9px; }
+.t-hm-h48 { font-family: var(--font-inter), var(--font-pretendard), sans-serif; font-weight: 600; font-size: 48px; line-height: 48px; letter-spacing: -1.44px; }
+.t-hm-meta15 { font-family: var(--font-inter), var(--font-pretendard), sans-serif; font-weight: 600; font-size: 15px; line-height: 21px; letter-spacing: 0px; }
+.t-hm-kr12 { font-family: var(--font-pretendard), var(--font-inter), sans-serif; font-weight: 400; font-size: 12px; line-height: 18px; letter-spacing: 0px; }
+.t-hm-statement { font-family: var(--font-garamond), 'EB Garamond', serif; font-weight: 600; font-size: 34px; line-height: 39.1px; letter-spacing: -0.34px; }
+.t-hm-kr19 { font-family: var(--font-pretendard), var(--font-inter), sans-serif; font-weight: 600; font-size: 19px; line-height: 29.5px; letter-spacing: -0.19px; }
+.t-hm-arrow15 { font-family: var(--font-inter), var(--font-pretendard), sans-serif; font-weight: 400; font-size: 15px; line-height: 21px; letter-spacing: 0px; }
+.t-hm-num12 { font-family: var(--font-inter), var(--font-pretendard), sans-serif; font-weight: 600; font-size: 12px; line-height: 17px; letter-spacing: 0px; }
+.t-hm-list20 { font-family: var(--font-inter), var(--font-pretendard), sans-serif; font-weight: 600; font-size: 20px; line-height: 28px; letter-spacing: 0px; }
+.t-hm-arrow18 { font-family: var(--font-inter), var(--font-pretendard), sans-serif; font-weight: 600; font-size: 18px; line-height: 25.2px; letter-spacing: 0px; }
+.t-hm-pnum13 { font-family: var(--font-inter), var(--font-pretendard), sans-serif; font-weight: 600; font-size: 13px; line-height: 18.2px; letter-spacing: 0px; }
+.t-hm-ptitle { font-family: var(--font-inter), var(--font-pretendard), sans-serif; font-weight: 600; font-size: 48px; line-height: 50.4px; letter-spacing: -1.68px; }
+.t-hm-tag { font-family: var(--font-inter), var(--font-pretendard), sans-serif; font-weight: 600; font-size: 11.5px; line-height: 16.1px; letter-spacing: 0.69px; }
+.t-hm-kr15 { font-family: var(--font-pretendard), var(--font-inter), sans-serif; font-weight: 400; font-size: 15px; line-height: 23.3px; letter-spacing: -0.3px; }
+.t-hm-arrow13 { font-family: var(--font-inter), var(--font-pretendard), sans-serif; font-weight: 400; font-size: 13px; line-height: 18.2px; letter-spacing: 0px; }
+.t-hm-pname { font-family: var(--font-inter), var(--font-pretendard), sans-serif; font-weight: 700; font-size: 13px; line-height: 18.2px; letter-spacing: 0.26px; }
+.t-hm-pdesc { font-family: var(--font-pretendard), var(--font-inter), sans-serif; font-weight: 600; font-size: 13px; line-height: 18.2px; letter-spacing: -0.26px; }
+.t-hm-startup { font-family: var(--font-inter), var(--font-pretendard), sans-serif; font-weight: 700; font-size: 44px; line-height: 52.8px; letter-spacing: -0.88px; }
+.t-hm-kr22 { font-family: var(--font-pretendard), var(--font-inter), sans-serif; font-weight: 500; font-size: 22px; line-height: 25.3px; letter-spacing: -0.44px; }
+.t-hm-work { font-family: var(--font-pretendard), var(--font-inter), sans-serif; font-weight: 600; font-size: 13px; line-height: 16.9px; letter-spacing: -0.13px; }
+.t-hm-big { font-family: var(--font-inter), var(--font-pretendard), sans-serif; font-weight: 600; font-size: 54.4px; line-height: 50px; letter-spacing: -0.54px; }
+.t-hm-btn14s { font-family: var(--font-inter), var(--font-pretendard), sans-serif; font-weight: 600; font-size: 14px; line-height: 19.6px; letter-spacing: -0.28px; }
+.t-hm-btn14m { font-family: var(--font-inter), var(--font-pretendard), sans-serif; font-weight: 500; font-size: 14px; line-height: 19.6px; letter-spacing: -0.28px; }
+.t-hm-arrow14 { font-family: var(--font-inter), var(--font-pretendard), sans-serif; font-weight: 400; font-size: 14px; line-height: 19.6px; letter-spacing: -0.28px; }
+.t-hm-closing { font-family: var(--font-inter), var(--font-pretendard), sans-serif; font-weight: 600; font-size: 32px; line-height: 35.2px; letter-spacing: -0.96px; }
+.t-hm-kr16s { font-family: var(--font-pretendard), var(--font-inter), sans-serif; font-weight: 600; font-size: 16px; line-height: 22.4px; letter-spacing: 0px; }
+.t-hm-arrow16 { font-family: var(--font-inter), var(--font-pretendard), sans-serif; font-weight: 400; font-size: 16px; line-height: 22.4px; letter-spacing: 0px; }
+.t-hm-footer-h2 { font-family: var(--font-pretendard), var(--font-inter), sans-serif; font-weight: 500; font-size: 26px; line-height: 33.8px; letter-spacing: -0.78px; }
+@media (max-width: 767px) {
+  .footer-h2 { font-size: 26px; line-height: 33.8px; letter-spacing: -0.78px; }
+  .footer-link { font-size: 16px; line-height: 22.4px; }
+}
