@@ -29,7 +29,7 @@ export default function Project() {
   return (
     <section
       id="project"
-      className="relative bg-white px-12 pt-[100px] pb-[100px] text-ink"
+      className="relative bg-white px-12 pt-[100px] pb-[112px] text-ink"
     >
       {/* side lines */}
       {[398, 1301, 2204].map((top) => (
@@ -54,7 +54,7 @@ export default function Project() {
       {PROJECTS.map((p) => (
         <article key={p.no} style={{ paddingTop: p.pt }}>
           <div className="ml-[33px] flex gap-[61px]">
-            <div className="flex h-[586px] w-[600px] flex-col justify-end pb-0">
+            <div className="h-[586px] w-[600px] pt-[166px]">
               <div className="h-[312px]">
                 <div className="flex items-start gap-4">
                   <span className="mt-2 text-[13px] leading-[18px] font-semibold text-ink/60">
@@ -93,7 +93,7 @@ export default function Project() {
           </div>
 
           {/* progress */}
-          <div className="ml-[727px] flex gap-[6px] pt-5">
+          <div className="ml-[694px] flex gap-[6px] pt-5">
             {Array.from({ length: p.bars }).map((_, i) => (
               <span
                 key={i}
@@ -103,7 +103,7 @@ export default function Project() {
           </div>
 
           {/* caption */}
-          <div className="ml-[727px] flex w-[930px] items-center pt-4">
+          <div className="ml-[695px] flex w-[930px] items-center pt-4">
             <span className="text-sm leading-[19.6px] font-bold tracking-[0.28px]">
               PROJECT NAME
             </span>

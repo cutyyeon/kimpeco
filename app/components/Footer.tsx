@@ -4,7 +4,7 @@ const eyebrowCls =
 
 export default function Footer() {
   return (
-    <footer className="bg-ink px-12 pt-16 pb-16 text-white">
+    <footer className="bg-ink px-12 pt-16 pb-[31px] text-white">
       <div className="flex">
         <h2 className="w-[792px] font-kr text-[38px] leading-[49px] font-medium tracking-[-1.12px]">
           당신의 <span className="text-pink">브랜드</span>에 꼭 맞는
@@ -31,11 +31,11 @@ export default function Footer() {
         </div>
       </div>
 
-      <a href="#contact" className={`${linkCls} mt-1 ml-[840px] block`}>
+      <a href="#contact" className={`${linkCls} mt-[6px] ml-[840px] block`}>
         Contact →
       </a>
 
-      <div className="mt-[217px] flex justify-between font-kr">
+      <div className="mt-[220px] flex gap-[705px] font-kr">
         <p className="text-[13px] leading-[22.1px] font-semibold tracking-[-0.26px] text-white/60">
           KIMPECO · 대표 킴페코
           <br />
@@ -43,7 +43,7 @@ export default function Footer() {
           <br />
           경기도 의왕시 포일동
         </p>
-        <p className="mr-[740px] pt-[23px] text-[13px] leading-[25px] font-medium tracking-[-0.26px] text-white/80">
+        <p className="pt-[23px] text-[13px] leading-[25px] font-medium tracking-[-0.26px] text-white/80">
           yeon0820@nate.com
           <br />
           010-8804-8659

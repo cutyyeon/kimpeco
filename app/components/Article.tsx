@@ -6,8 +6,8 @@ export default function Article() {
       className="relative h-[903px] overflow-hidden text-white"
       style={{
         background: [
-          "radial-gradient(ellipse 60% 70% at 92% 0%, rgba(72,60,190,0.75), transparent 70%)",
-          "linear-gradient(180deg, #e875a8 0%, #e875a8 28%, #a54f98 62%, #2b2b86 100%)",
+          "radial-gradient(ellipse 60% 70% at 92% 0%, rgba(255,140,190,0.55), transparent 70%)",
+          "linear-gradient(180deg, #e875a8 0%, #e875a8 28%, #b8508c 62%, #782855 100%)",
         ].join(","),
       }}
     >
@@ -40,9 +40,9 @@ export default function Article() {
       </div>
 
       {/* headline */}
-      <h2 className="absolute top-[546px] left-12 text-[131.3px] leading-[120.82px] font-medium tracking-[-1.31px]">
+      <h2 className="absolute top-[552px] left-12 text-[131.3px] leading-[120.82px] font-medium tracking-[-1.31px]">
         <span className="block text-white/45">Your idea,</span>
-        <span className="block">
+        <span className="mt-[18px] block">
           Well made<span className="text-[#ff2988]">.</span>
         </span>
       </h2>

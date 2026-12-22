@@ -6,13 +6,13 @@ const SERVICES = [
 
 export default function About() {
   return (
-    <section id="about" className="bg-white px-12 pt-[160px] pb-[160px] text-ink">
+    <section id="about" className="bg-white px-12 pt-[160px] pb-[191px] text-ink">
       {/* title row */}
       <div className="flex items-end justify-between">
         <h2 className="text-[96px] leading-[96px] font-semibold tracking-[-2.88px]">
           About
         </h2>
-        <span className="mb-[1px] text-[15px] leading-[21px] font-semibold text-ink/60">
+        <span className="mb-[8px] text-[15px] leading-[21px] font-semibold text-ink/60">
           (Who we are)
         </span>
       </div>
@@ -28,12 +28,12 @@ export default function About() {
       </p>
 
       {/* body row */}
-      <div className="mt-[95px] flex items-start justify-between">
+      <div className="mt-[95px] flex items-start">
         <div className="flex h-[453px] w-[603px] items-center justify-center rounded-xl bg-ink/[0.07] font-kr text-[13px] leading-5 text-ink/50">
           대표 / 작업 이미지
         </div>
 
-        <div className="w-[540px] font-kr text-[19px] leading-[32.3px] font-semibold tracking-[-0.19px]">
+        <div className="ml-12 w-[540px] font-kr text-[19px] leading-[32.3px] font-semibold tracking-[-0.19px]">
           <p>
             KIMPECO는 창의적인 시선으로 함께 일합니다.
             <br />
@@ -55,7 +55,7 @@ export default function About() {
           </a>
         </div>
 
-        <ul className="w-[384px]">
+        <ul className="ml-[57px] w-[384px]">
           {SERVICES.map((s) => (
             <li
               key={s.no}

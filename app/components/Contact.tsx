@@ -11,8 +11,9 @@ const INFO = [
   { label: "Channel", value: "김페코 컴퍼니 YouTube ↗" },
 ];
 
-const labelCls =
+const labelBase =
   "font-kr text-[13px] leading-[18.2px] tracking-[0.78px] text-white";
+const labelCls = `${labelBase} block h-[32.4px] pt-1`;
 const lineCls = "border-b border-white/30";
 const inputCls = `h-[52px] w-full bg-transparent text-[21px] text-white outline-none placeholder:text-white/30 ${lineCls}`;
 
@@ -22,7 +23,7 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      className="bg-ink px-12 pt-[220px] pb-[88px] text-white"
+      className="bg-ink px-12 pt-[220px] pb-[180px] text-white"
     >
       <div className="flex items-start justify-between border-b border-white/[0.16] pb-14">
         <h2 className="text-[168px] leading-[154.56px] font-medium tracking-[-5.04px]">
@@ -61,24 +62,24 @@ export default function Contact() {
           <div className="grid grid-cols-2 gap-x-7 gap-y-7">
             <label className="block">
               <span className={labelCls}>회사 · 브랜드명 *</span>
-              <input className={`mt-4 ${inputCls} font-kr`} placeholder="브랜드명 입력" />
+              <input className={`${inputCls} font-kr`} placeholder="브랜드명 입력" />
             </label>
             <label className="block">
               <span className={labelCls}>담당자 *</span>
-              <input className={`mt-4 ${inputCls} font-kr`} placeholder="이름 · 직함" />
+              <input className={`${inputCls} font-kr`} placeholder="이름 · 직함" />
             </label>
             <label className="block">
               <span className={labelCls}>연락처 *</span>
-              <input className={`mt-4 ${inputCls}`} placeholder="010-0000-0000" inputMode="tel" />
+              <input className={`${inputCls}`} placeholder="010-0000-0000" inputMode="tel" />
             </label>
             <label className="block">
               <span className={labelCls}>이메일 *</span>
-              <input className={`mt-4 ${inputCls}`} placeholder="name@company.com" type="email" />
+              <input className={`${inputCls}`} placeholder="name@company.com" type="email" />
             </label>
           </div>
 
           <fieldset className="mt-7">
-            <legend className={labelCls}>KIMPECO를 어떻게 알게 되셨나요?</legend>
+            <legend className={`${labelBase} block h-[19px]`}>KIMPECO를 어떻게 알게 되셨나요?</legend>
             <div className="mt-3 flex gap-2">
               {CHANNELS.map((c) => (
                 <button
@@ -97,10 +98,10 @@ export default function Contact() {
             </div>
           </fieldset>
 
-          <label className="mt-7 block">
+          <label className="mt-7 block pb-[6px]">
             <span className={labelCls}>문의 내용 *</span>
             <textarea
-              className={`mt-4 h-[140px] w-full resize-none bg-transparent pt-[14px] font-kr text-[21px] leading-[28.9px] text-white outline-none placeholder:text-white/30 ${lineCls}`}
+              className={`h-[140px] w-full resize-none bg-transparent pt-[14px] font-kr text-[21px] leading-[28.9px] text-white outline-none placeholder:text-white/30 ${lineCls}`}
               placeholder="프로젝트 · 컨설팅 내용과 일정, 예산 등을 편하게 적어 주세요."
             />
           </label>
