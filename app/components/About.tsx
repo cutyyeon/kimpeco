@@ -6,20 +6,21 @@ const SERVICES = [
 
 export default function About() {
   return (
-    <section id="about" className="bg-white px-12 pt-[160px] pb-[191px] text-ink">
+    <section
+      id="about"
+      className="bg-white px-12 pt-[160px] pb-[191px] text-ink"
+    >
       {/* title row */}
       <div className="flex items-end justify-between">
-        <h2 className="text-[96px] leading-[96px] font-semibold tracking-[-2.88px]">
-          About
-        </h2>
-        <span className="mb-[8px] text-[15px] leading-[21px] font-semibold text-ink/60">
+        <h2 className="t-home-inter-semi-bold-96-lh-96-ls-n2_88">About</h2>
+        <span className="t-mobile-en-label-medium mb-[8px] text-ink/60">
           (Who we are)
         </span>
       </div>
       <div className="mt-[23px] h-px w-full bg-ink/[0.14]" />
 
       {/* statement */}
-      <p className="mt-[69px] max-w-[973px] font-garamond text-[72px] leading-[83px] font-semibold tracking-[-0.72px]">
+      <p className="t-home-eb-garamond-semibold-72-lh-83-ls-n0_72 mt-[69px] max-w-[973px]">
         A one-person studio shaping ideas
         <br />
         and crafting design that
@@ -29,11 +30,11 @@ export default function About() {
 
       {/* body row */}
       <div className="mt-[95px] flex items-start">
-        <div className="flex h-[453px] w-[603px] items-center justify-center rounded-xl bg-ink/[0.07] font-kr text-[13px] leading-5 text-ink/50">
+        <div className="t-home-pretendard-regular-13-lh-20-ls-0 flex h-[453px] w-[603px] items-center justify-center rounded-xl bg-ink/[0.07] text-ink/50">
           대표 / 작업 이미지
         </div>
 
-        <div className="ml-12 w-[540px] font-kr text-[19px] leading-[32.3px] font-semibold tracking-[-0.19px]">
+        <div className="t-home-pretendard-semibold-19-lh-32_3-ls-n0_19 ml-12 w-[540px]">
           <p>
             KIMPECO는 창의적인 시선으로 함께 일합니다.
             <br />
@@ -48,10 +49,10 @@ export default function About() {
           </p>
           <a
             href="#contact"
-            className="mt-8 inline-flex h-[54px] items-center gap-[14px] rounded-full border-[1.5px] border-ink px-7 font-inter text-base font-semibold tracking-normal"
+            className="t-mobile-en-label-large mt-8 inline-flex h-[54px] items-center gap-[14px] rounded-full border-[1.5px] border-ink px-7"
           >
             About KIMPECO
-            <span className="font-normal">→</span>
+            <span className="t-home-inter-regular-16-lh-22_4-ls-0">→</span>
           </a>
         </div>
 
@@ -61,14 +62,12 @@ export default function About() {
               key={s.no}
               className="flex items-center border-t border-ink/[0.14] py-[15px] last:border-b"
             >
-              <span className="w-[30px] text-xs leading-[17px] font-semibold text-ink/50">
+              <span className="t-home-inter-semi-bold-12-lh-17-ls-0 w-[30px] text-ink/50">
                 {s.no}
               </span>
-              <span className="flex-1 text-xl leading-7 font-semibold">
-                {s.title}
-              </span>
+              <span className="t-mobile-en-list-item flex-1">{s.title}</span>
               <span
-                className={`text-lg leading-[25px] ${s.active ? "text-pink" : "text-ink/50"}`}
+                className={`t-home-inter-regular-18-lh-25-ls-0 ${s.active ? "text-pink" : "text-ink/50"}`}
               >
                 →
               </span>

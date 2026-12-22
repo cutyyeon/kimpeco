@@ -73,7 +73,7 @@ export default function MenuProvider({
       >
         <div className="relative min-h-full min-w-[1280px] pb-12">
           <header className="flex items-start justify-between px-12 pt-[18px]">
-            <span className="pt-[10px] text-[26px] leading-8 font-semibold tracking-[-0.5px]">
+            <span className="t-menu-wordmark pt-[10px]">
               KIMPECO
             </span>
             <button
@@ -102,13 +102,13 @@ export default function MenuProvider({
                     onClick={closeMenu}
                     className="group flex h-[130px] items-start transition-colors hover:text-pink"
                   >
-                    <span className="mt-[91px] w-[28px] text-[13px] leading-[13.65px]">
+                    <span className="t-menu-number mt-[91px] w-[28px]">
                       {item.no}
                     </span>
-                    <span className="ml-6 mt-[10px] text-[104px] leading-[109.2px] font-medium tracking-[-4.68px]">
+                    <span className="t-menu-desktop-item ml-6 mt-[10px]">
                       {item.title}
                     </span>
-                    <span className="mt-[90px] ml-auto font-kr text-[15px] leading-[15.75px] tracking-[-0.3px]">
+                    <span className="t-menu-kr-label mt-[90px] ml-auto">
                       {item.label}
                     </span>
                   </a>
@@ -117,7 +117,7 @@ export default function MenuProvider({
             </ul>
           </nav>
 
-          <div className="absolute bottom-12 left-12 flex gap-10 text-[13px] leading-[18.2px]">
+          <div className="t-menu-contact absolute bottom-12 left-12 flex gap-10">
             <a href="mailto:yeon0820@nate.com">yeon0820@nate.com</a>
             <a href="tel:01088048659">010-8804-8659</a>
             <a href="#">Instagram ↗</a>

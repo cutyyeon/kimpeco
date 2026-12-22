@@ -1,17 +1,17 @@
 export default function Closing() {
   return (
     <section className="flex h-[1680px] flex-col items-center bg-white pt-[660px] text-center text-ink">
-      <h2 className="text-[62.2px] leading-[68.4px] font-semibold tracking-[-1.87px]">
+      <h2 className="t-home-inter-semi-bold-62_2-lh-68_4-ls-n1_87">
         Projects across
         <br />
         Brand · Digital · Print
       </h2>
       <a
         href="#project"
-        className="mt-[63px] inline-flex h-[54px] items-center gap-[10px] rounded-full border border-ink px-[33px] font-kr text-base leading-[22.4px] font-semibold"
+        className="mt-[63px] inline-flex h-[54px] items-center gap-[10px] rounded-full border border-ink px-[33px] t-home-pretendard-semibold-16-lh-22_4-ls-0"
       >
         더 알아보기
-        <span className="font-inter font-normal">→</span>
+        <span className="t-home-inter-regular-16-lh-22_4-ls-0">→</span>
       </a>
     </section>
   );

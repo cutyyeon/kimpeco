@@ -61,24 +61,22 @@ export default function Hero() {
 
       {/* header */}
       <header className="absolute left-12 right-12 top-7 flex items-start justify-between">
-        <span className="text-[26px] leading-8 font-semibold tracking-[-0.5px]">
-          KIMPECO
-        </span>
+        <span className="t-menu-wordmark">KIMPECO</span>
         <MenuButton />
       </header>
 
       {/* intro */}
-      <div className="absolute top-[105px] left-[4.46%] font-mono text-base leading-6">
+      <div className="t-mobile-en-status absolute top-[105px] left-[4.46%]">
         Customized &amp;
         <br />
         Creative Studio
       </div>
-      <div className="absolute top-[105px] left-[34.9%] font-mono text-base leading-6">
+      <div className="t-mobile-en-status absolute top-[105px] left-[34.9%]">
         One studio.
         <br />
         Every design you need.
       </div>
-      <div className="absolute top-[105px] left-[66%] font-mono text-base leading-6">
+      <div className="t-mobile-en-status absolute top-[105px] left-[66%]">
         KIMPECO is a one-person design studio
         <br />
         crafting brand, web and print for
@@ -89,7 +87,7 @@ export default function Hero() {
       </div>
 
       {/* headline */}
-      <h1 className="absolute top-[220px] left-[130px] font-garamond text-[123.1px] leading-[108px] font-medium tracking-[-2.46px]">
+      <h1 className="t-home-eb-garamond-medium-123_1-lh-108-ls-n2_46 absolute top-[220px] left-[130px]">
         <span className="block">Design,</span>
         <span className="block text-pink">customized</span>
         <span className="block">for the way</span>
@@ -98,10 +96,10 @@ export default function Hero() {
       </h1>
 
       {/* status row */}
-      <div className="absolute right-[61px] bottom-[58px] left-[77px] flex items-center justify-between font-mono text-base leading-6">
-        <span>GMT+9 KR 00:00</span>
-        <span className="tracking-[4%]">0000 X 0000 Y</span>
-        <span>Scroll ↓</span>
+      <div className="absolute right-[61px] bottom-[58px] left-[77px] flex items-center justify-between">
+        <span className="t-mobile-en-status">GMT+9 KR 00:00</span>
+        <span className="t-desktop-en-status">0000 X 0000 Y</span>
+        <span className="t-mobile-en-status">Scroll ↓</span>
       </div>
     </section>
   );

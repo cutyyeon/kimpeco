@@ -42,10 +42,8 @@ export default function Project() {
       ))}
 
       <div className="flex items-end justify-between">
-        <h2 className="text-[96px] leading-[96px] font-semibold tracking-[-2.88px]">
-          Project
-        </h2>
-        <span className="mb-px text-[15px] leading-[21px] font-semibold text-ink/60">
+        <h2 className="t-home-inter-semi-bold-96-lh-96-ls-n2_88">Project</h2>
+        <span className="t-mobile-en-label-medium mb-px text-ink/60">
           (Selected work)
         </span>
       </div>
@@ -57,37 +55,39 @@ export default function Project() {
             <div className="h-[586px] w-[600px] pt-[166px]">
               <div className="h-[312px]">
                 <div className="flex items-start gap-4">
-                  <span className="mt-2 text-[13px] leading-[18px] font-semibold text-ink/60">
+                  <span className="t-mobile-en-list-number mt-2 text-ink/60">
                     {p.no}
                   </span>
-                  <h3 className="text-[107.1px] leading-[112.5px] font-semibold tracking-[-3.75px]">
+                  <h3 className="t-home-inter-semi-bold-107_1-lh-112_5-ls-n3_75">
                     {p.title}
                   </h3>
                 </div>
-                <ul className="mt-0 flex gap-[6px] pb-6">
+                <ul className="flex gap-[6px] pb-6">
                   {p.tags.map((t) => (
                     <li
                       key={t}
-                      className="rounded-full border border-ink/25 px-[11px] py-[6px] text-[11.5px] leading-[16.1px] font-semibold tracking-[0.69px]"
+                      className="t-home-inter-semi-bold-11_5-lh-16_1-ls-0_69 rounded-full border border-ink/25 px-[11px] py-[6px]"
                     >
                       {t}
                     </li>
                   ))}
                 </ul>
-                <p className="pb-7 font-kr text-[22px] leading-[37.4px] tracking-[-0.44px] text-ink/80">
+                <p className="t-home-pretendard-regular-22-lh-37_4-ls-n0_44 pb-7 text-ink/80">
                   {p.desc}
                 </p>
                 <a
                   href="#contact"
-                  className="mt-9 inline-flex h-11 items-center gap-[10px] rounded-full border border-ink px-[23px] text-sm leading-[19.6px] font-semibold"
+                  className="t-home-inter-semi-bold-14-lh-19_6-ls-0 mt-9 inline-flex h-11 items-center gap-[10px] rounded-full border border-ink px-[23px]"
                 >
                   Explore
-                  <span className="font-normal">→</span>
+                  <span className="t-home-inter-regular-14-lh-19_6-ls-0">
+                    →
+                  </span>
                 </a>
               </div>
             </div>
 
-            <div className="flex h-[586px] w-[938px] items-center justify-center rounded-2xl bg-ink/[0.07] font-kr text-[13px] leading-5 text-ink/50">
+            <div className="t-home-pretendard-regular-13-lh-20-ls-0 flex h-[586px] w-[938px] items-center justify-center rounded-2xl bg-ink/[0.07] text-ink/50">
               프로젝트 이미지
             </div>
           </div>
@@ -104,13 +104,13 @@ export default function Project() {
 
           {/* caption */}
           <div className="ml-[695px] flex w-[930px] items-center pt-4">
-            <span className="text-sm leading-[19.6px] font-bold tracking-[0.28px]">
+            <span className="t-home-inter-bold-14-lh-19_6-ls-0_28">
               PROJECT NAME
             </span>
-            <span className="ml-3 font-kr text-sm leading-[19.6px] font-semibold tracking-[-0.28px] text-ink/70">
+            <span className="t-home-pretendard-semibold-14-lh-19_6-ls-n0_28 ml-3 text-ink/70">
               프로젝트 설명 입력 영역
             </span>
-            <span className="ml-auto text-[11.5px] leading-[16.1px] font-semibold text-ink/60">
+            <span className="t-home-inter-semi-bold-11_5-lh-16_1-ls-0 ml-auto text-ink/60">
               01 / {String(p.bars).padStart(2, "0")}
             </span>
           </div>
