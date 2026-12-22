@@ -679,3 +679,8 @@
   .t-project-desktop-toggle { font-size: 12px; line-height: 16.8px; }
   .t-project-desktop-cta { font-size: 15px; line-height: 21px; letter-spacing: 0.3px; }
 }
+
+/* ===== Mobile overrides (< 768px) — KIMPECO/Menu/Mobile/Item ===== */
+@media (max-width: 767px) {
+  .t-menu-desktop-item { font-size: 44px; line-height: 46.2px; letter-spacing: -1.98px; }
+}

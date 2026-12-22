@@ -72,8 +72,8 @@ export default function MenuProvider({
           open ? "opacity-100" : "pointer-events-none opacity-0"
         }`}
       >
-        <div className="relative min-h-full min-w-[1280px] pb-12">
-          <header className="flex items-start justify-between px-12 pt-[18px]">
+        <div className="relative min-h-full min-w-[1280px] pb-12 max-md:min-w-0">
+          <header className="flex items-start justify-between px-12 pt-[18px] max-md:h-[120px] max-md:px-5">
             <span className="t-menu-wordmark pt-[10px]">
               KIMPECO
             </span>
@@ -81,7 +81,7 @@ export default function MenuProvider({
               type="button"
               aria-label="메뉴 닫기"
               onClick={closeMenu}
-              className="flex size-12 items-center justify-center"
+              className="flex size-12 items-center justify-center max-md:-mt-2"
             >
               <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
                 <path
@@ -94,22 +94,22 @@ export default function MenuProvider({
             </button>
           </header>
 
-          <nav className="mt-[84px] px-12">
+          <nav className="mt-[84px] px-12 max-md:mt-0 max-md:px-5">
             <ul>
               {ITEMS.map((item) => (
                 <li key={item.no} className="border-b border-white/[0.14]">
                   <Link
                     href={item.href}
                     onClick={closeMenu}
-                    className="group flex h-[130px] items-start transition-colors hover:text-pink"
+                    className="group flex h-[130px] items-start transition-colors hover:text-pink max-md:h-[66px]"
                   >
-                    <span className="t-menu-number mt-[91px] w-[28px]">
+                    <span className="t-menu-number mt-[91px] w-[28px] max-md:mt-[38px]">
                       {item.no}
                     </span>
                     <span className="t-menu-desktop-item ml-6 mt-[10px]">
                       {item.title}
                     </span>
-                    <span className="t-menu-kr-label mt-[90px] ml-auto">
+                    <span className="t-menu-kr-label mt-[90px] ml-auto max-md:mt-[37px]">
                       {item.label}
                     </span>
                   </Link>
@@ -118,7 +118,7 @@ export default function MenuProvider({
             </ul>
           </nav>
 
-          <div className="t-menu-contact absolute bottom-12 left-12 flex gap-10">
+          <div className="t-menu-contact absolute bottom-12 left-12 flex gap-10 max-md:left-5 max-md:flex-wrap max-md:gap-x-10 max-md:gap-y-3 max-md:pr-5">
             <a href="mailto:yeon0820@nate.com">yeon0820@nate.com</a>
             <a href="tel:01088048659">010-8804-8659</a>
             <a href="#">Instagram ↗</a>
