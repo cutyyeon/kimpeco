@@ -569,3 +569,84 @@
   line-height: 23.8px;
   letter-spacing: 0.34px;
 }
+
+/* KIMPECO/Contact/Desktop/Intro */
+.t-contact-desktop-intro {
+  font-family: var(--font-pretendard), var(--font-inter), sans-serif;
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 28.9px;
+  letter-spacing: -0.34px;
+}
+
+/* KIMPECO/Contact/Desktop/Info Label */
+.t-contact-desktop-info-label {
+  font-family: var(--font-inter), var(--font-pretendard), sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 16.8px;
+  letter-spacing: 1.2px;
+}
+
+/* KIMPECO/Contact/Desktop/Info Value */
+.t-contact-desktop-info-value {
+  font-family: var(--font-pretendard), var(--font-inter), sans-serif;
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 28.9px;
+  letter-spacing: -0.34px;
+}
+
+/* KIMPECO/Contact/Desktop/Field Label */
+.t-contact-desktop-field-label {
+  font-family: var(--font-pretendard), var(--font-inter), sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 18.2px;
+  letter-spacing: 0.78px;
+}
+
+/* KIMPECO/Contact/Desktop/Input */
+.t-contact-desktop-input {
+  font-family: var(--font-pretendard), var(--font-inter), sans-serif;
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 23.8px;
+  letter-spacing: 0px;
+}
+
+/* KIMPECO/Contact/Desktop/Textarea */
+.t-contact-desktop-textarea {
+  font-family: var(--font-pretendard), var(--font-inter), sans-serif;
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 28.9px;
+  letter-spacing: 0px;
+}
+
+/* KIMPECO/Contact/Desktop/Choice */
+.t-contact-desktop-choice {
+  font-family: var(--font-pretendard), var(--font-inter), sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 21px;
+  letter-spacing: 0px;
+}
+
+/* KIMPECO/Contact/Desktop/Consent Note */
+.t-contact-desktop-consent-note {
+  font-family: var(--font-pretendard), var(--font-inter), sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 22.1px;
+  letter-spacing: -0.28px;
+}
+
+/* KIMPECO/Contact/Desktop/Submit */
+.t-contact-desktop-submit {
+  font-family: var(--font-pretendard), var(--font-inter), sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 22.4px;
+  letter-spacing: 0px;
+}

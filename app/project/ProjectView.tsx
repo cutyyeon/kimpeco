@@ -143,7 +143,7 @@ export default function ProjectView() {
           })}
         </div>
         <Link
-          href="/#contact"
+          href="/contact"
           className={`t-project-desktop-cta pointer-events-auto flex items-center gap-3 rounded-full border-[1.5px] px-8 py-[18px] ${line} ${
             dark ? "bg-ink text-white" : "bg-white text-ink"
           }`}

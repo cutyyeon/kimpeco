@@ -27,7 +27,7 @@ export function useMenu() {
 const ITEMS = [
   { no: "01", title: "Project", label: "프로젝트", href: "/project" },
   { no: "02", title: "About", label: "소개", href: "/#about" },
-  { no: "03", title: "Contact", label: "문의", href: "/#contact" },
+  { no: "03", title: "Contact", label: "문의", href: "/contact" },
 ];
 
 export default function MenuProvider({

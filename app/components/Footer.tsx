@@ -32,7 +32,7 @@ export default function Footer() {
         </div>
       </div>
 
-      <a href="/#contact" className={`${linkCls} mt-[6px] ml-[840px] block`}>
+      <a href="/contact" className={`${linkCls} mt-[6px] ml-[840px] block`}>
         Contact →
       </a>
 
