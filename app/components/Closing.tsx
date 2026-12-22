@@ -7,7 +7,7 @@ export default function Closing() {
         Brand · Digital · Print
       </h2>
       <a
-        href="#project"
+        href="/project"
         className="mt-[63px] inline-flex h-[54px] items-center gap-[10px] rounded-full border border-ink px-[33px] t-home-pretendard-semibold-16-lh-22_4-ls-0"
       >
         더 알아보기

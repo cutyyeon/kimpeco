@@ -76,7 +76,7 @@ export default function Project() {
                   {p.desc}
                 </p>
                 <a
-                  href="#contact"
+                  href="/project"
                   className="t-home-inter-semi-bold-14-lh-19_6-ls-0 mt-9 inline-flex h-11 items-center gap-[10px] rounded-full border border-ink px-[23px]"
                 >
                   Explore

@@ -14,10 +14,10 @@ export default function Footer() {
         </h2>
         <div className="ml-12 w-[83px]">
           <p className={eyebrowCls}>MENU</p>
-          <a href="#project" className={`${linkCls} mt-4 block`}>
+          <a href="/project" className={`${linkCls} mt-4 block`}>
             Project →
           </a>
-          <a href="#about" className={`${linkCls} mt-[10px] block`}>
+          <a href="/#about" className={`${linkCls} mt-[10px] block`}>
             About →
           </a>
         </div>
@@ -32,7 +32,7 @@ export default function Footer() {
         </div>
       </div>
 
-      <a href="#contact" className={`${linkCls} mt-[6px] ml-[840px] block`}>
+      <a href="/#contact" className={`${linkCls} mt-[6px] ml-[840px] block`}>
         Contact →
       </a>
 

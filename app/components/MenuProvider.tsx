@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import {
   createContext,
   useCallback,
@@ -24,9 +25,9 @@ export function useMenu() {
 }
 
 const ITEMS = [
-  { no: "01", title: "Project", label: "프로젝트", href: "#project" },
-  { no: "02", title: "About", label: "소개", href: "#about" },
-  { no: "03", title: "Contact", label: "문의", href: "#contact" },
+  { no: "01", title: "Project", label: "프로젝트", href: "/project" },
+  { no: "02", title: "About", label: "소개", href: "/#about" },
+  { no: "03", title: "Contact", label: "문의", href: "/#contact" },
 ];
 
 export default function MenuProvider({
@@ -97,7 +98,7 @@ export default function MenuProvider({
             <ul>
               {ITEMS.map((item) => (
                 <li key={item.no} className="border-b border-white/[0.14]">
-                  <a
+                  <Link
                     href={item.href}
                     onClick={closeMenu}
                     className="group flex h-[130px] items-start transition-colors hover:text-pink"
@@ -111,7 +112,7 @@ export default function MenuProvider({
                     <span className="t-menu-kr-label mt-[90px] ml-auto">
                       {item.label}
                     </span>
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>

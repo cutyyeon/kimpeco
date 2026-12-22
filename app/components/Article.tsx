@@ -56,7 +56,7 @@ export default function Article() {
           Start a Project →
         </a>
         <a
-          href="#project"
+          href="/project"
           className="flex h-10 items-center rounded-full border border-white/50 px-[22px] t-banner-button-secondary"
         >
           View Projects →
