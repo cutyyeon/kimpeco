@@ -10,7 +10,7 @@ export default function ContactPage() {
   return (
     <main>
       <ContactView />
-      <div className="h-[240px] bg-white" />
+      <div className="h-[240px] bg-white max-md:h-[120px]" />
       <Footer />
     </main>
   );

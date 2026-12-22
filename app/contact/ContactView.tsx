@@ -36,7 +36,7 @@ function Choices({
   toggle: (v: string) => void;
 }) {
   return (
-    <div className="mt-[13px] flex gap-2">
+    <div className="mt-[13px] flex gap-2 max-md:mt-3 max-md:flex-wrap">
       {items.map((c) => (
         <button
           key={c}
@@ -60,7 +60,7 @@ export default function ContactView() {
 
   return (
     <div className="bg-white text-ink">
-      <header className="flex h-[150px] items-start justify-between px-12 pt-7">
+      <header className="flex h-[150px] items-start justify-between px-12 pt-7 max-md:h-[140px] max-md:px-5 max-md:pt-[18px]">
         <Link href="/" className="t-menu-wordmark">
           KIMPECO
         </Link>
@@ -70,17 +70,17 @@ export default function ContactView() {
           aria-expanded={open}
           aria-controls="site-menu"
           onClick={openMenu}
-          className="-mt-[10px] flex h-12 w-12 flex-col items-center justify-center gap-[7px]"
+          className="-mt-[10px] flex h-12 w-12 flex-col max-md:-mt-2 items-center justify-center gap-[7px]"
         >
           <span className="block h-0.5 w-7 bg-ink" />
           <span className="block h-0.5 w-7 bg-ink" />
         </button>
       </header>
 
-      <section className="mt-[70px] h-[213px] px-12">
-        <div className={`relative h-full ${line}`}>
+      <section className="mt-[70px] h-[213px] px-12 max-md:mt-0 max-md:h-auto max-md:px-5">
+        <div className={`relative flex h-full flex-col max-md:gap-8 max-md:pb-[33px] ${line}`}>
           <h1 className="t-contact-desktop-title text-pink">Contact</h1>
-          <p className="t-contact-desktop-intro absolute right-0 top-[68px] w-[420px]">
+          <p className="t-contact-desktop-intro absolute right-0 top-[68px] w-[420px] max-md:static max-md:w-[300px]">
             브랜드, 웹, 인쇄까지.
             <br />
             어떤 고민이든 편하게 남겨 주세요.
@@ -90,37 +90,37 @@ export default function ContactView() {
         </div>
       </section>
 
-      <section className="flex gap-[100px] px-12 pt-[88px]">
-        <dl className="flex w-[511px] shrink-0 flex-col gap-8">
+      <section className="flex gap-[100px] px-12 pt-[88px] max-md:flex-col max-md:gap-[42px] max-md:px-5 max-md:pt-12">
+        <dl className="flex w-[511px] shrink-0 flex-col gap-8 max-md:w-full max-md:gap-[31px]">
           {INFO.map((i) => (
-            <div key={i.label} className="flex flex-col gap-[11px]">
+            <div key={i.label} className="flex flex-col gap-[11px] max-md:gap-[10px]">
               <dt className="t-contact-desktop-info-label">{i.label}</dt>
-              <dd className="t-contact-desktop-info-value">{i.value}</dd>
+              <dd className="t-contact-desktop-info-value max-md:min-h-[27px]">{i.value}</dd>
             </div>
           ))}
         </dl>
 
         <form
-          className="flex w-[1021px] flex-col gap-7"
+          className="flex w-[1021px] flex-col gap-7 max-md:w-full max-md:gap-[29px]"
           onSubmit={(e) => e.preventDefault()}
           noValidate
         >
-          <div className="flex gap-[27px]">
-            <label className="flex w-[497px] flex-col gap-[10px] pt-1">
+          <div className="flex gap-[27px] max-md:flex-col max-md:gap-[29px]">
+            <label className="flex w-[497px] flex-col gap-[10px] pt-1 max-md:w-full">
               <Label required>회사 · 브랜드명</Label>
               <input className={inputCls} placeholder="브랜드명 입력" />
             </label>
-            <label className="flex w-[497px] flex-col gap-[10px] pt-1">
+            <label className="flex w-[497px] flex-col gap-[10px] pt-1 max-md:w-full">
               <Label required>담당자</Label>
               <input className={inputCls} placeholder="이름 · 직함" />
             </label>
           </div>
-          <div className="flex gap-[27px]">
-            <label className="flex w-[497px] flex-col gap-[10px] pt-1">
+          <div className="flex gap-[27px] max-md:flex-col max-md:gap-[29px]">
+            <label className="flex w-[497px] flex-col gap-[10px] pt-1 max-md:w-full">
               <Label required>연락처</Label>
               <input className={inputCls} placeholder="010-0000-0000" inputMode="tel" />
             </label>
-            <label className="flex w-[497px] flex-col gap-[10px] pt-1">
+            <label className="flex w-[497px] flex-col gap-[10px] pt-1 max-md:w-full">
               <Label required>이메일</Label>
               <input className={inputCls} placeholder="name@company.com" type="email" />
             </label>
@@ -156,7 +156,7 @@ export default function ContactView() {
             />
           </label>
 
-          <label className="flex min-h-[76px] gap-[11px]">
+          <label className="flex min-h-[76px] gap-[11px] max-md:min-h-[70px]">
             <input type="checkbox" className="mt-1 size-4 accent-pink" />
             <span className="flex flex-col gap-[3px]">
               <span className="t-contact-desktop-consent-title">

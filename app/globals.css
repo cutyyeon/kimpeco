@@ -24,7 +24,7 @@ html {
 
 body {
   font-family: var(--font-inter), var(--font-pretendard), sans-serif;
-  min-width: 1280px;
+  min-width: 0;
 }
 
 /* Article marquee */
@@ -45,4 +45,8 @@ body {
   .marquee {
     animation: none;
   }
+}
+
+@media (min-width: 768px) {
+  body { min-width: 1280px; }
 }
