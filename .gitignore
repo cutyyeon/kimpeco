@@ -43,3 +43,6 @@ next-env.d.ts
 # local tools / private
 /.claude/
 /.playwright-mcp/
+
+# netlify local state
+/.netlify/
