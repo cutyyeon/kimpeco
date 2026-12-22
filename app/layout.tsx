@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { EB_Garamond, Geist_Mono, Inter } from "next/font/google";
 import localFont from "next/font/local";
+import MenuProvider from "./components/MenuProvider";
 import "./globals.css";
 
 const inter = Inter({
@@ -36,7 +37,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="ko"
       className={`${inter.variable} ${garamond.variable} ${geistMono.variable} ${pretendard.variable} antialiased`}
     >
-      <body>{children}</body>
+      <body>
+        <MenuProvider>{children}</MenuProvider>
+      </body>
     </html>
   );
 }

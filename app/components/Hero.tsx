@@ -1,3 +1,5 @@
+import MenuButton from "./MenuButton";
+
 const GRID_X = ["3.3%", "34.5%", "65.6%", "96.8%"];
 const GRID_Y = [301, 614];
 
@@ -62,14 +64,7 @@ export default function Hero() {
         <span className="text-[26px] leading-8 font-semibold tracking-[-0.5px]">
           KIMPECO
         </span>
-        <button
-          type="button"
-          aria-label="메뉴 열기"
-          className="mt-[10px] flex w-10 flex-col gap-2"
-        >
-          <span className="block h-0.5 w-10 bg-white" />
-          <span className="block h-0.5 w-10 bg-white" />
-        </button>
+        <MenuButton />
       </header>
 
       {/* intro */}
