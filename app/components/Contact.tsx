@@ -5,9 +5,9 @@ import { useState } from "react";
 const CHANNELS = ["인스타그램", "검색", "지인 소개", "기타"];
 
 const INFO = [
-  { label: "Email", value: "email@example.com" },
-  { label: "Tel", value: "010-0000-0000" },
-  { label: "Address", value: "주소 입력" },
+  { label: "Email", value: "yeon0820@nate.com" },
+  { label: "Tel", value: "010-8804-8659" },
+  { label: "Address", value: "경기도 의왕시 포일동" },
   { label: "Channel", value: "김페코 컴퍼니 YouTube ↗" },
 ];
 
