@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 const CARDS = Array.from({ length: 10 }, (_, i) => `Project ${String(i + 1).padStart(2, "0")}`);
 
 export default function Article() {
@@ -55,12 +57,12 @@ export default function Article() {
         >
           Start a Project →
         </a>
-        <a
+        <Link
           href="/project"
           className="flex h-10 items-center rounded-full border border-white/50 px-[22px] t-banner-button-secondary"
         >
           View Projects →
-        </a>
+        </Link>
       </div>
     </section>
   );

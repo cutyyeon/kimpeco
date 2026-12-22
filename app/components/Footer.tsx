@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 const linkCls =
   "footer-link t-home-inter-medium-18-lh-25_2-ls-0 whitespace-nowrap";
 const eyebrowCls =
@@ -15,12 +17,12 @@ export default function Footer() {
         <div className="flex max-md:mt-[60px] md:contents">
         <div className="ml-12 w-[83px] max-md:ml-0 max-md:w-[121px]">
           <p className={eyebrowCls}>MENU</p>
-          <a href="/project" className={`${linkCls} mt-4 block`}>
+          <Link href="/project" className={`${linkCls} mt-4 block`}>
             Project →
-          </a>
-          <a href="/#about" className={`${linkCls} mt-[10px] block`}>
+          </Link>
+          <Link href="/#about" className={`${linkCls} mt-[10px] block`}>
             About →
-          </a>
+          </Link>
         </div>
         <div className="ml-[168px] w-[109px] max-md:ml-0">
           <p className={eyebrowCls}>CHANNEL</p>
@@ -34,9 +36,9 @@ export default function Footer() {
         </div>
       </div>
 
-      <a href="/contact" className={`${linkCls} mt-[6px] ml-[840px] block max-md:ml-0 max-md:mt-[10px]`}>
+      <Link href="/contact" className={`${linkCls} mt-[6px] ml-[840px] block max-md:ml-0 max-md:mt-[10px]`}>
         Contact →
-      </a>
+      </Link>
 
       <div className="mt-[220px] flex gap-[705px] max-md:mt-[142px] max-md:block">
         <p className="footer-biz t-home-pretendard-semibold-13-lh-22_1-ls-n0_26 text-white/60">

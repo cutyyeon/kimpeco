@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 const PROJECTS = [
   {
     no: "01",
@@ -75,7 +77,7 @@ export default function Project() {
                 <p className="t-home-pretendard-regular-22-lh-37_4-ls-n0_44 pb-7 text-ink/80">
                   {p.desc}
                 </p>
-                <a
+                <Link
                   href="/project"
                   className="t-home-inter-semi-bold-14-lh-19_6-ls-0 mt-9 inline-flex h-11 items-center gap-[10px] rounded-full border border-ink px-[23px]"
                 >
@@ -83,7 +85,7 @@ export default function Project() {
                   <span className="t-home-inter-regular-14-lh-19_6-ls-0">
                     →
                   </span>
-                </a>
+                </Link>
               </div>
             </div>
 
