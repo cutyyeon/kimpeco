@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #171717;
+  --white: #ffffff;
+  --pink: #e875a8;
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-pink: var(--pink);
+  --font-inter: var(--font-inter), var(--font-pretendard), sans-serif;
+  --font-garamond: var(--font-garamond), serif;
+  --font-mono: var(--font-geist-mono), monospace;
+  --font-kr: var(--font-pretendard), var(--font-inter), sans-serif;
+}
+
+html {
+  background: var(--white);
+  color: var(--ink);
+}
+
+body {
+  font-family: var(--font-inter), var(--font-pretendard), sans-serif;
+  min-width: 1280px;
+}
+
+/* Article marquee */
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee {
+  animation: marquee 60s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee {
+    animation: none;
+  }
+}
