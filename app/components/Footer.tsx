@@ -41,7 +41,7 @@ export default function Footer() {
           <br />
           사업자등록번호 입력 영역
           <br />
-          주소 입력 영역
+          경기도 의왕시 포일동
         </p>
         <p className="mr-[740px] pt-[23px] text-[13px] leading-[25px] font-medium tracking-[-0.26px] text-white/80">
           yeon0820@nate.com
