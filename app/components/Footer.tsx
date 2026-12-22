@@ -44,9 +44,9 @@ export default function Footer() {
           주소 입력 영역
         </p>
         <p className="mr-[740px] pt-[23px] text-[13px] leading-[25px] font-medium tracking-[-0.26px] text-white/80">
-          이메일 입력
+          yeon0820@nate.com
           <br />
-          연락처 입력
+          010-8804-8659
         </p>
       </div>
 
