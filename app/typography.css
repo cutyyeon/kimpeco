@@ -668,3 +668,14 @@
   .footer-biz { line-height: 20.3px; }
   .footer-contact { line-height: 25px; }
 }
+
+/* ===== Mobile overrides (< 768px) — KIMPECO/Project/Mobile/* ===== */
+@media (max-width: 767px) {
+  .t-project-desktop-title { font-size: 64px; line-height: 58.88px; letter-spacing: -1.92px; }
+  .t-project-desktop-intro { font-size: 15px; line-height: 23.25px; letter-spacing: -0.3px; }
+  .t-project-desktop-tab { font-size: 14px; line-height: 19.6px; }
+  .t-project-desktop-pill { font-size: 13px; line-height: 18.2px; letter-spacing: -0.26px; }
+  .t-project-desktop-card-desc { font-size: 16px; line-height: 22.4px; letter-spacing: -0.32px; }
+  .t-project-desktop-toggle { font-size: 12px; line-height: 16.8px; }
+  .t-project-desktop-cta { font-size: 15px; line-height: 21px; letter-spacing: 0.3px; }
+}
